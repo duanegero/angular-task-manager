@@ -1,0 +1,8 @@
+<!-- Display the heading passed in from the parent -->
+<h2 class="text-xl font-semibold">{{ heading() }}</h2>
+
+<!-- Loop through the tasks input using Angular's @for directive -->
+@for (task of tasks(); track task.task) {
+  <!-- Passing the current task object as [taskItem] input -->
+  <app-task-list-item [taskItem]="task"></app-task-list-item>
+}
